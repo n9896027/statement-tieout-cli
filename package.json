@@ -1,0 +1,43 @@
+{
+  "name": "statement-tieout-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI and library to tie out CSV and QBO bank statements to the exact cent and pinpoint row discrepancies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "statement-tieout": "./bin/statement-tieout.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo:balanced": "node ./bin/statement-tieout.js ./samples/01-balanced-checking.csv",
+    "demo:ocr": "node ./bin/statement-tieout.js ./samples/02-ocr-shifted-row.csv",
+    "demo:fee": "node ./bin/statement-tieout.js ./samples/03-extra-bank-fee.qbo --beginning 14250.00"
+  },
+  "keywords": [
+    "bank-statement",
+    "reconciliation",
+    "tie-out",
+    "qbo",
+    "ofx",
+    "csv",
+    "bookkeeping",
+    "accounting",
+    "quickbooks",
+    "cli"
+  ],
+  "homepage": "https://statementlocal.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/n9896027/statement-tieout-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/n9896027/statement-tieout-cli/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
