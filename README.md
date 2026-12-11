@@ -2,7 +2,10 @@
 
 Zero-dependency Node.js CLI and library to check bank statement exports (`.csv` and `.qbo` / `.ofx`) locally before you import them into QuickBooks, Xero, or Excel.
 
-> **No-install 3-second browser preflight (0 bytes uploaded):** Need to inspect a bank-statement PDF for hidden privacy metadata leaks, unmasked account numbers, and broken running-balance rows before importing? Run the free [StatementLocal 3-Second PDF Preflight](https://statementlocal.app/preflight/) in your browser, or convert full PDF statements to QuickBooks `.QBO`, Xero `.CSV`, and reconciled Excel offline at [StatementLocal](https://statementlocal.app).
+> **Companion Benchmarks & Zero-Upload Tools:**
+> - **[bank-statement-pdf-quirks](https://github.com/n9896027/bank-statement-pdf-quirks)** — Catalog of 55 global bank statement PDF parsing traps (US, UK/EU DATEV, UAE/GCC, APAC) + 12-case synthetic PDF/CSV/QBO test corpus.
+> - **[StatementLocal](https://statementlocal.app/?utm_source=github&utm_medium=statement_tieout_cli)** — Offline Rust WASM + Tauri PDF-to-`.QBO`/Xero/Excel converter with exact-cent reconciliation (`$0` cloud upload) and a free [3-Second Browser Preflight](https://statementlocal.app/preflight/?utm_source=github&utm_medium=statement_tieout_cli).
+> - **[Picily](https://picily.com/?utm_source=github&utm_medium=statement_tieout_cli)** — Free zero-upload browser inspector to strip hidden EXIF/PDF metadata and redact bank screenshots before sharing.
 
 It verifies `Beginning Balance + Credits - Debits = Ending Balance` in exact integer cents, flags row-level running-balance breaks, and catches duplicate rows, duplicate QBO `<FITID>` tags, check sequence gaps, and Dec-to-Jan year rollover bugs.
 
@@ -75,6 +78,12 @@ npm test
 ## Need PDF-to-QBO/Excel Conversion First?
 
 This CLI checks `.csv` and `.qbo` files you already have. If your clients only send multi-page or scanned PDF bank statements, [StatementLocal](https://statementlocal.app) extracts transactions directly from PDFs with zero uploads (in-browser Rust WebAssembly plus an Apple-notarized macOS desktop app with offline Apple Vision OCR and a Windows desktop build), runs the same exact-cent tie-out before export, and outputs `.qbo`, `.iif`, Xero `.csv`, and formula-verified `.xlsx` with flat pricing and no per-page credits. For a quick no-install privacy metadata and bad-row check on any PDF, use the free [3-Second Preflight](https://statementlocal.app/preflight/).
+
+## Related Projects
+
+- **[bank-statement-pdf-quirks](https://github.com/n9896027/bank-statement-pdf-quirks)** — Open-source catalog of 55 global bank statement PDF quirks, regional field guides, and a 12-case synthetic PDF/CSV/QBO benchmark suite to test your parser before production.
+- **[StatementLocal](https://statementlocal.app/?utm_source=github&utm_medium=statement_tieout_cli)** — 100% local offline Rust WASM + desktop converter turning messy multi-page or scanned bank PDFs into QuickBooks `.QBO`, Xero `.CSV`, and formula-verified `.xlsx` with exact-cent tie-out and zero uploads ([3-Second Preflight](https://statementlocal.app/preflight/?utm_source=github&utm_medium=statement_tieout_cli)).
+- **[Picily](https://picily.com/?utm_source=github&utm_medium=statement_tieout_cli)** — Free zero-upload browser tool to strip hidden EXIF/PDF metadata and redact sensitive account numbers from bank screenshots before sharing.
 
 ## Affiliate Program
 
