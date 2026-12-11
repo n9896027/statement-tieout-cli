@@ -2,6 +2,8 @@
 
 Zero-dependency Node.js CLI and library to check bank statement exports (`.csv` and `.qbo` / `.ofx`) locally before you import them into QuickBooks, Xero, or Excel.
 
+> **No-install 3-second browser preflight (0 bytes uploaded):** Need to inspect a bank-statement PDF for hidden privacy metadata leaks, unmasked account numbers, and broken running-balance rows before importing? Run the free [StatementLocal 3-Second PDF Preflight](https://statementlocal.app/preflight/) in your browser, or convert full PDF statements to QuickBooks `.QBO`, Xero `.CSV`, and reconciled Excel offline at [StatementLocal](https://statementlocal.app).
+
 It verifies `Beginning Balance + Credits - Debits = Ending Balance` in exact integer cents, flags row-level running-balance breaks, and catches duplicate rows, duplicate QBO `<FITID>` tags, check sequence gaps, and Dec-to-Jan year rollover bugs.
 
 Everything runs locally on your machine with Node.js built-ins only. No files are uploaded anywhere.
@@ -72,7 +74,13 @@ npm test
 
 ## Need PDF-to-QBO/Excel Conversion First?
 
-This CLI checks `.csv` and `.qbo` files you already have. If your clients only send multi-page or scanned PDF bank statements, [StatementLocal](https://statementlocal.app) extracts transactions directly from PDFs with zero uploads (in-browser Rust WebAssembly plus an Apple-notarized macOS desktop app with offline Apple Vision OCR and a Windows desktop build), runs the same exact-cent tie-out before export, and outputs `.qbo`, `.iif`, Xero `.csv`, and formula-verified `.xlsx` with flat pricing and no per-page credits.
+This CLI checks `.csv` and `.qbo` files you already have. If your clients only send multi-page or scanned PDF bank statements, [StatementLocal](https://statementlocal.app) extracts transactions directly from PDFs with zero uploads (in-browser Rust WebAssembly plus an Apple-notarized macOS desktop app with offline Apple Vision OCR and a Windows desktop build), runs the same exact-cent tie-out before export, and outputs `.qbo`, `.iif`, Xero `.csv`, and formula-verified `.xlsx` with flat pricing and no per-page credits. For a quick no-install privacy metadata and bad-row check on any PDF, use the free [3-Second Preflight](https://statementlocal.app/preflight/).
+
+## Affiliate Program
+
+Recommend StatementLocal to bookkeepers, CPAs, or small-business clients? Join the open partner program (instant approval, 180-day cookie):
+
+- **Affiliate Program (Earn 30% lifetime recurring):** https://affiliates.creem.io/join/statementlocal
 
 ## License
 
