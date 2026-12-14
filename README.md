@@ -5,6 +5,7 @@ Zero-dependency Node.js CLI and library to check bank statement exports (`.csv` 
 > **Companion Benchmarks & Zero-Upload Tools:**
 > - **[bank-statement-pdf-quirks](https://github.com/n9896027/bank-statement-pdf-quirks)** — Catalog of 55 global bank statement PDF parsing traps (US, UK/EU DATEV, UAE/GCC, APAC) + 12-case synthetic PDF/CSV/QBO test corpus.
 > - **[StatementLocal](https://statementlocal.app/?utm_source=github&utm_medium=statement_tieout_cli)** — Offline Rust WASM + Tauri PDF-to-`.QBO`/Xero/Excel converter with exact-cent reconciliation (`$0` cloud upload) and a free [3-Second Browser Preflight](https://statementlocal.app/preflight/?utm_source=github&utm_medium=statement_tieout_cli).
+> - **[StatementLocal Desktop & Workbench](https://statementlocal.app/download/?utm_source=github&utm_medium=statement_tieout_cli)** — Download the macOS/Windows desktop app or [open the browser workbench](https://statementlocal.app/app/?utm_source=github&utm_medium=statement_tieout_cli) to convert bank PDFs to QuickBooks, Xero, or Excel locally.
 > - **[Picily](https://picily.com/?utm_source=github&utm_medium=statement_tieout_cli)** — Free zero-upload browser inspector to strip hidden EXIF/PDF metadata and redact bank screenshots before sharing.
 
 It verifies `Beginning Balance + Credits - Debits = Ending Balance` in exact integer cents, flags row-level running-balance breaks, and catches duplicate rows, duplicate QBO `<FITID>` tags, check sequence gaps, and Dec-to-Jan year rollover bugs.
